@@ -559,7 +559,7 @@ ul {
 .hero__bg {
   position: absolute;
   inset: 0;
-  background: url("../assets/img/hero-poster.jpg") center / cover no-repeat;
+  background: #1d1a17;
   transform: scale(1.08);
   animation: heroZoom 12s var(--ease-out) forwards;
 }
@@ -2650,4 +2650,29 @@ body.is-locked {
   background: #fff;
   backdrop-filter: none;
   -webkit-backdrop-filter: none;
+}
+
+
+/* ---- Hero : diaporama photos (remplace la vidéo en attendant la vidéo de l'hôtel) ---- */
+.hero__slides { position: absolute; inset: 0; }
+.hero__slide {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  animation: heroSlideFade 18s infinite;
+}
+.hero__slide:nth-child(2) { animation-delay: 6s; }
+.hero__slide:nth-child(3) { animation-delay: 12s; }
+@keyframes heroSlideFade {
+  0% { opacity: 0; }
+  6% { opacity: 1; }
+  33% { opacity: 1; }
+  40% { opacity: 0; }
+  100% { opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero__slide { animation: none; }
+  .hero__slide:first-child { opacity: 1; }
 }

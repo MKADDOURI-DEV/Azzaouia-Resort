@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Azzaouia Resort — Main JavaScript
+   Hôtel Imane Al Khalil — Main JavaScript
    Vanilla JS, no dependencies. Depends on js/config.js and js/i18n.js.
    ========================================================================== */
 
@@ -307,7 +307,7 @@
     return params;
   }
 
-  /* Any element carrying data-reserve opens Nozoul.
+  /* Any element carrying data-reserve opens WhatsApp.
      data-room-type="…" is forwarded to the engine when present. */
   document.addEventListener("click", function (e) {
     var trigger = e.target.closest ? e.target.closest("[data-reserve]") : null;
@@ -343,6 +343,14 @@
     return (item.thumbs && item.thumbs[i]) || item.images[i];
   }
 
+  /* Prix : "Sur demande" tant que le tarif n'est pas confirmé (price = null). */
+  function priceHtml(item) {
+    if (typeof item.price === "number") {
+      return "<bdi>" + item.price + " MAD</bdi> <em>" + escapeHtml(I18N.t("acc.perNight")) + "</em>";
+    }
+    return escapeHtml(I18N.t("acc.onRequest"));
+  }
+
   function renderAccommodationCards() {
     if (!accGrid) return;
     accGrid.innerHTML = "";
@@ -367,8 +375,7 @@
             '<li><span class="stay-card__fact-label">' + escapeHtml(I18N.t("acc.capacity")) + "</span>" +
             '<span class="stay-card__fact-value">' + escapeHtml(I18N.pick(item.capacity)) + "</span></li>" +
             '<li><span class="stay-card__fact-label">' + escapeHtml(I18N.t("acc.from")) + "</span>" +
-            '<span class="stay-card__fact-value stay-card__price"><bdi>' + item.price + " MAD</bdi> " +
-            '<em>' + escapeHtml(I18N.t("acc.perNight")) + "</em></span></li>" +
+            '<span class="stay-card__fact-value stay-card__price">' + priceHtml(item) + "</span></li>" +
           "</ul>" +
           '<div class="stay-card__actions">' +
             '<button type="button" class="btn btn--ghost stay-card__more" data-stay-open="' + escapeHtml(item.id) + '">' +
@@ -433,8 +440,7 @@
           '<p class="stay-detail__desc">' + escapeHtml(I18N.pick(item.long)) + "</p>" +
           '<dl class="stay-detail__specs">' +
             "<div><dt>" + escapeHtml(I18N.t("acc.capacity")) + "</dt><dd>" + escapeHtml(I18N.pick(item.capacity)) + "</dd></div>" +
-            "<div><dt>" + escapeHtml(I18N.t("acc.from")) + "</dt><dd><bdi>" + item.price + " MAD</bdi> " +
-              escapeHtml(I18N.t("acc.perNight")) + "</dd></div>" +
+            "<div><dt>" + escapeHtml(I18N.t("acc.from")) + "</dt><dd>" + priceHtml(item) + "</dd></div>" +
           "</dl>" +
           listBlock("acc.rates", I18N.pick(item.rates)) +
           listBlock("acc.goodToKnow", I18N.pick(item.notes)) +
@@ -680,6 +686,9 @@
         return;
       }
 
+      var msgEl = $("message");
+      var wa = [name, email, msgEl ? msgEl.value.trim() : ""].filter(Boolean).join("\n");
+      Reservation.openWhatsApp(wa);
       formStatus.textContent = I18N.t("ctc.ok");
       formStatus.className = "form__status is-success";
       contactForm.reset();
@@ -852,7 +861,7 @@
     });
   }
 
-  /* Hero search "Réserver" — validates, then opens Nozoul with the dates. */
+  /* Hero search "Réserver" — validates, then opens WhatsApp with the dates. */
   if (hbBookNow) {
     hbBookNow.addEventListener("click", function () {
       updateSummary();

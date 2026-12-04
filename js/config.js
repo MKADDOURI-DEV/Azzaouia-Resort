@@ -1,310 +1,344 @@
 /* ==========================================================================
-   Azzaouia Resort — Central configuration
+   Hôtel Café & Restaurant Imane Al Khalil — Central configuration
    --------------------------------------------------------------------------
-   >>> PASTE THE NOZOUL RESERVATION URL BELOW. It is used everywhere. <<<
+   Contact values marked "À CONFIRMER" come from the client's content pack and
+   MUST be replaced by the official data before going live.
    ========================================================================== */
 
 var SITE_CONFIG = {
-  /* ---------------------------------------------------------------
-     1. NOZOUL RESERVATION ENGINE
-     Replace PASTE_NOZOUL_URL_HERE with the real URL, e.g.
-     "https://booking.nozoul.ma/azzaouia-resort"
-     This is the ONLY place the URL appears in the whole project.
-     --------------------------------------------------------------- */
-  NOZOUL_RESERVATION_URL: "https://azzaouiaresort.nozoul.ma/#/be/5f39360e-bbf6-4a0a-b129-48f770077068/book",
-
-  /* Open the engine in a new tab (true) or the same tab (false).
-     New tab keeps the current site alive behind the booking flow. */
-  NOZOUL_OPEN_IN_NEW_TAB: true,
-
-  /* Send the hero search (dates, guests) to Nozoul as query parameters.
-     The exact param names Nozoul expects (period/adults/child/ages) are
-     hardcoded in Reservation.buildUrl() below — don't rename them here. */
-  NOZOUL_SEND_PARAMS: true
+  HOTEL_NAME: "Hôtel Café & Restaurant Imane Al Khalil",
+  WHATSAPP: "212523000000", /* À CONFIRMER — international format, no + or spaces */
+  PHONE: "+212523000000", /* À CONFIRMER */
+  PHONE_DISPLAY: "+212 5 23 00 00 00", /* À CONFIRMER */
+  EMAIL: "contact@imanealkhalil.ma" /* À CONFIRMER */
 };
 
 /* ==========================================================================
-   Accommodation data
-   --------------------------------------------------------------------------
-   All content below is taken from the original website. Nothing is invented.
-   Fields left empty are simply not displayed.
+   Accommodation data (rooms) — tarifs "sur demande" tant que price = null
    ========================================================================== */
 
 var ACCOMMODATIONS = [
   {
-    id: "chambre-double",
-    type: "room",
-    price: 660,
-    tag: { fr: "14 chambres", en: "14 rooms", ar: "14 غرفة" },
-    name: { fr: "Chambre Double", en: "Double Room", ar: "غرفة مزدوجة" },
-    capacity: { fr: "1 à 2 personnes", en: "1 to 2 guests", ar: "شخص إلى شخصين" },
-    short: {
-      fr: "Une chambre chaleureuse au style marocain authentique, idéale pour un séjour paisible en pleine nature.",
-      en: "A warm room in authentic Moroccan style, ideal for a peaceful stay surrounded by nature.",
-      ar: "غرفة دافئة بطراز مغربي أصيل، مثالية لإقامة هادئة في قلب الطبيعة."
+    "id": "classique",
+    "type": "room",
+    "price": null,
+    "tag": {
+      "fr": "2 personnes",
+      "en": "2 guests",
+      "ar": "شخصان"
     },
-    long: {
-      fr: "Nos 12 chambres doubles marient l'artisanat marocain traditionnel au confort contemporain. Chacune ouvre sur le calme du village d'Aïn Sahla, aux portes du Parc National de Tazekka.",
-      en: "Our 12 double rooms combine traditional Moroccan craftsmanship with contemporary comfort. Each one opens onto the quiet of Aïn Sahla village, at the gateway to Tazekka National Park.",
-      ar: "تجمع غرفنا المزدوجة الاثنتا عشرة بين الحرفية المغربية التقليدية والراحة العصرية. تطل كل غرفة على هدوء قرية عين سهلة عند مدخل المنتزه الوطني لتازكة."
+    "name": {
+      "fr": "Chambre Classique",
+      "en": "Classic Room",
+      "ar": "غرفة كلاسيكية"
     },
-    rates: {
-      fr: [
-        "1 adulte, petit-déjeuner : 700 MAD",
-        "1 adulte, déjeuner inclus : 900 MAD",
-        "2 adultes, petit-déjeuner : 900 MAD",
-        "2 adultes, déjeuner inclus : 1300 MAD",
-        "Enfant supplémentaire : +350 MAD"
+    "capacity": {
+      "fr": "2 personnes",
+      "en": "2 guests",
+      "ar": "شخصان"
+    },
+    "short": {
+      "fr": "Une chambre simple et lumineuse, avec un lit double et l'essentiel pour un séjour reposant au cœur de la ville.",
+      "en": "A simple, bright room with a double bed and everything you need for a restful stay in the heart of town.",
+      "ar": "غرفة بسيطة ومشرقة، بسرير مزدوج وفيها ما يلزم لإقامة هادئة في قلب المدينة."
+    },
+    "long": {
+      "fr": "Une chambre simple et lumineuse, avec un lit double et l'essentiel pour un séjour reposant au cœur de la ville.",
+      "en": "A simple, bright room with a double bed and everything you need for a restful stay in the heart of town.",
+      "ar": "غرفة بسيطة ومشرقة، بسرير مزدوج وفيها ما يلزم لإقامة هادئة في قلب المدينة."
+    },
+    "rates": {
+      "fr": [
+        "Lit double",
+        "Salle de bain privée",
+        "Wi-Fi",
+        "Climatisation",
+        "Télévision"
       ],
-      en: [
-        "1 adult, breakfast: 700 MAD",
-        "1 adult, lunch included: 900 MAD",
-        "2 adults, breakfast: 900 MAD",
-        "2 adults, lunch included: 1300 MAD",
-        "Additional child: +350 MAD"
+      "en": [
+        "Double bed",
+        "Private bathroom",
+        "Wi-Fi",
+        "Air conditioning",
+        "Television"
       ],
-      ar: [
-        "شخص بالغ واحد، فطور: 700 درهم",
-        "شخص بالغ واحد، مع الغداء: 900 درهم",
-        "شخصان بالغان، فطور: 900 درهم",
-        "شخصان بالغان، مع الغداء: 1300 درهم",
-        "طفل إضافي: +350 درهم"
+      "ar": [
+        "سرير مزدوج",
+        "حمام خاص",
+        "واي فاي",
+        "تكييف",
+        "تلفاز"
       ]
     },
-    notes: {
-      fr: ["Restriction : limite d'âge de 8 ans"],
-      en: ["Restriction: 8-year age limit"],
-      ar: ["شرط: الحد العمري 8 سنوات"]
+    "notes": {
+      "fr": [],
+      "en": [],
+      "ar": []
     },
-    images: [
-      "assets/img/chambre-double/chambre-double-01.jpg",
-      "assets/img/chambre-double/chambre-double-02.jpg"
+    "images": [
+      "https://media.base44.com/images/public/6b0052f68edbb049727b9951/92257b824__DSC1945.jpg"
     ],
-    thumbs: [
-      "assets/img/chambre-double/chambre-double-01-sm.jpg",
-      "assets/img/chambre-double/chambre-double-02-sm.jpg"
+    "thumbs": [
+      "https://media.base44.com/images/public/6b0052f68edbb049727b9951/92257b824__DSC1945.jpg"
     ]
   },
-
   {
-    id: "grande-suite",
-    type: "suite",
-    price: 2420,
-    tag: { fr: "3 Suite", en: "3 Suite", ar: "جناح 3" },
-    name: { fr: "Grande Suite", en: "Large Suite", ar: "جناح كبير" },
-    capacity: { fr: "Jusqu'à 6 personnes", en: "Up to 6 guests", ar: "حتى 6 أشخاص" },
-    short: {
-      fr: "Notre plus vaste suite, pensée pour les familles élargies et les séjours en groupe.",
-      en: "Our largest suite, designed for extended families and group stays.",
-      ar: "أوسع أجنحتنا، مصمم للعائلات الكبيرة والإقامات الجماعية."
+    "id": "twin",
+    "type": "room",
+    "price": null,
+    "tag": {
+      "fr": "2 personnes",
+      "en": "2 guests",
+      "ar": "شخصان"
     },
-    long: {
-      fr: "La Grande Suite offre le plus grand volume du resort, avec un coin salon généreux pour réunir toute la famille. Elle fait partie des 5 suites du domaine.",
-      en: "The Large Suite offers the resort's most generous volume, with a spacious lounge area for the whole family. It is one of the estate's 5 suites.",
-      ar: "يوفر الجناح الكبير أوسع مساحة في المنتجع، مع ركن جلوس رحب يجمع العائلة بأكملها. وهو من بين الأجنحة الخمسة بالمنتجع."
+    "name": {
+      "fr": "Chambre Twin",
+      "en": "Twin Room",
+      "ar": "غرفة بسريرين"
     },
-    rates: {
-      fr: [
-        "1 ou 2 adultes, petit-déjeuner : 1800 MAD",
-        "Adulte supplémentaire : +300 MAD",
-        "Enfant supplémentaire : +150 MAD"
+    "capacity": {
+      "fr": "2 personnes",
+      "en": "2 guests",
+      "ar": "شخصان"
+    },
+    "short": {
+      "fr": "Deux lits séparés, une grande baie vitrée et un espace pour poser ses affaires.",
+      "en": "Two separate beds, a large window and space to settle in.",
+      "ar": "سريران منفصلان ونافذة كبيرة ومساحة لترتيب الأمتعة."
+    },
+    "long": {
+      "fr": "Deux lits séparés, une grande baie vitrée et un espace pour poser ses affaires.",
+      "en": "Two separate beds, a large window and space to settle in.",
+      "ar": "سريران منفصلان ونافذة كبيرة ومساحة لترتيب الأمتعة."
+    },
+    "rates": {
+      "fr": [
+        "Deux lits",
+        "Salle de bain privée",
+        "Wi-Fi",
+        "Climatisation",
+        "Télévision"
       ],
-      en: [
-        "1 or 2 adults, breakfast: 1800 MAD",
-        "Additional adult: +300 MAD",
-        "Additional child: +150 MAD"
+      "en": [
+        "Two beds",
+        "Private bathroom",
+        "Wi-Fi",
+        "Air conditioning",
+        "Television"
       ],
-      ar: [
-        "شخص أو شخصان بالغان، فطور: 1800 درهم",
-        "شخص بالغ إضافي: +300 درهم",
-        "طفل إضافي: +150 درهم"
+      "ar": [
+        "سريران",
+        "حمام خاص",
+        "واي فاي",
+        "تكييف",
+        "تلفاز"
       ]
     },
-    notes: {
-      fr: ["Capacité maximale : 6 personnes"],
-      en: ["Maximum capacity: 6 guests"],
-      ar: ["السعة القصوى: 6 أشخاص"]
+    "notes": {
+      "fr": [],
+      "en": [],
+      "ar": []
     },
-    images: [
-      "assets/img/grande-suite/grande-suite-01.jpg"
+    "images": [
+      "https://media.base44.com/images/public/6b0052f68edbb049727b9951/3fb7687c4__DSC1995.jpg"
     ],
-    thumbs: [
-      "assets/img/grande-suite/grande-suite-01-sm.jpg"
+    "thumbs": [
+      "https://media.base44.com/images/public/6b0052f68edbb049727b9951/3fb7687c4__DSC1995.jpg"
     ]
   },
-
   {
-    id: "petite-suite",
-    type: "suite",
-    price: 1490,
-    tag: { fr: "4 Suite", en: "4 Suite", ar: "4 جناح" },
-    name: { fr: "Petite Suite", en: "Small Suite", ar: "جناح صغير" },
-    capacity: { fr: "Jusqu'à 4 personnes", en: "Up to 4 guests", ar: "حتى 4 أشخاص" },
-    short: {
-      fr: "Un espace plus généreux avec coin salon, pensé pour les familles et les petits groupes.",
-      en: "A roomier space with a lounge corner, made for families and small groups.",
-      ar: "مساحة أرحب مع ركن جلوس، مخصصة للعائلات والمجموعات الصغيرة."
+    "id": "triple",
+    "type": "room",
+    "price": null,
+    "tag": {
+      "fr": "3 personnes",
+      "en": "3 guests",
+      "ar": "ثلاثة أشخاص"
     },
-    long: {
-      fr: "La Petite Suite ajoute un coin salon à l'espace nuit, pour les familles qui souhaitent plus de place sans changer d'échelle. Elle fait partie des 5 suites du domaine.",
-      en: "The Small Suite adds a lounge corner to the sleeping area, for families who want more room without moving up a size. It is one of the estate's 5 suites.",
-      ar: "يضيف الجناح الصغير ركن جلوس إلى مساحة النوم، للعائلات التي ترغب في مساحة أوسع. وهو من بين الأجنحة الخمسة بالمنتجع."
+    "name": {
+      "fr": "Chambre Triple",
+      "en": "Triple Room",
+      "ar": "غرفة بثلاثة أسرّة"
     },
-    rates: {
-      fr: [
-        "1 ou 2 adultes, petit-déjeuner : 1400 MAD",
-        "Adulte supplémentaire : +300 MAD",
-        "Enfant supplémentaire : +150 MAD"
+    "capacity": {
+      "fr": "3 personnes",
+      "en": "3 guests",
+      "ar": "ثلاثة أشخاص"
+    },
+    "short": {
+      "fr": "Trois lits dans une même chambre, pour les amis ou la famille qui voyagent ensemble.",
+      "en": "Three beds in one room, for friends or family travelling together.",
+      "ar": "ثلاثة أسرّة في غرفة واحدة، للأصدقاء أو العائلة المسافرة معًا."
+    },
+    "long": {
+      "fr": "Trois lits dans une même chambre, pour les amis ou la famille qui voyagent ensemble.",
+      "en": "Three beds in one room, for friends or family travelling together.",
+      "ar": "ثلاثة أسرّة في غرفة واحدة، للأصدقاء أو العائلة المسافرة معًا."
+    },
+    "rates": {
+      "fr": [
+        "Trois lits",
+        "Salle de bain privée",
+        "Wi-Fi",
+        "Climatisation",
+        "Télévision"
       ],
-      en: [
-        "1 or 2 adults, breakfast: 1400 MAD",
-        "Additional adult: +300 MAD",
-        "Additional child: +150 MAD"
+      "en": [
+        "Three beds",
+        "Private bathroom",
+        "Wi-Fi",
+        "Air conditioning",
+        "Television"
       ],
-      ar: [
-        "شخص أو شخصان بالغان، فطور: 1400 درهم",
-        "شخص بالغ إضافي: +300 درهم",
-        "طفل إضافي: +150 درهم"
+      "ar": [
+        "ثلاثة أسرّة",
+        "حمام خاص",
+        "واي فاي",
+        "تكييف",
+        "تلفاز"
       ]
     },
-    notes: {
-      fr: ["Capacité maximale : 4 personnes"],
-      en: ["Maximum capacity: 4 guests"],
-      ar: ["السعة القصوى: 4 أشخاص"]
+    "notes": {
+      "fr": [],
+      "en": [],
+      "ar": []
     },
-    images: [
-      "assets/img/petite-suite/petite-suite-01.jpg",
-      "assets/img/petite-suite/petite-suite-02.jpg",
-      "assets/img/petite-suite/petite-suite-03.jpg",
-      "assets/img/petite-suite/petite-suite-04.jpg",
-      "assets/img/petite-suite/petite-suite-05.jpg",
-      "assets/img/petite-suite/petite-suite-06.jpg",
-      "assets/img/petite-suite/petite-suite-07.jpg",
-      "assets/img/petite-suite/petite-suite-08.jpg",
-      "assets/img/petite-suite/petite-suite-09.jpg",
-      "assets/img/petite-suite/petite-suite-10.jpg"
+    "images": [
+      "https://media.base44.com/images/public/6b0052f68edbb049727b9951/a36ecb097__DSC1914.jpg"
     ],
-    thumbs: [
-      "assets/img/petite-suite/petite-suite-01-sm.jpg",
-      "assets/img/petite-suite/petite-suite-02-sm.jpg",
-      "assets/img/petite-suite/petite-suite-03-sm.jpg",
-      "assets/img/petite-suite/petite-suite-04-sm.jpg",
-      "assets/img/petite-suite/petite-suite-05-sm.jpg",
-      "assets/img/petite-suite/petite-suite-06-sm.jpg",
-      "assets/img/petite-suite/petite-suite-07-sm.jpg",
-      "assets/img/petite-suite/petite-suite-08-sm.jpg",
-      "assets/img/petite-suite/petite-suite-09-sm.jpg",
-      "assets/img/petite-suite/petite-suite-10-sm.jpg"
+    "thumbs": [
+      "https://media.base44.com/images/public/6b0052f68edbb049727b9951/a36ecb097__DSC1914.jpg"
     ]
   },
-
   {
-    id: "dortoir",
-    type: "dorm",
-    price: 275,
-    tag: { fr: "4 dortoirs", en: "4 dormitories", ar: "4 مَهاجِع" },
-    name: { fr: "Dortoirs", en: "Dormitories", ar: "المهاجع" },
-    capacity: { fr: "Jusqu'à 12 personnes", en: "Up to 12 guests", ar: "حتى 12 شخصًا" },
-    short: {
-      fr: "Un espace convivial et sécurisé, idéal pour les groupes venus profiter du calme d'Aïn Sahla.",
-      en: "A friendly, secure space, ideal for groups coming to enjoy the quiet of Aïn Sahla.",
-      ar: "فضاء ودّي وآمن، مثالي للمجموعات القادمة للاستمتاع بهدوء عين سهلة."
+    "id": "familiale",
+    "type": "room",
+    "price": null,
+    "tag": {
+      "fr": "4 personnes",
+      "en": "4 guests",
+      "ar": "أربعة أشخاص"
     },
-    long: {
-      fr: "Nos 2 dortoirs accueillent les groupes, les randonneurs et les séjours scolaires ou associatifs, à quelques pas des sentiers du Parc National de Tazekka.",
-      en: "Our 2 dormitories host groups, hikers, and school or association stays, a few steps from the trails of Tazekka National Park.",
-      ar: "يستقبل مهجعانا المجموعات والمتنزهين والرحلات المدرسية والجمعوية، على بعد خطوات من مسالك المنتزه الوطني لتازكة."
+    "name": {
+      "fr": "Chambre Familiale",
+      "en": "Family Room",
+      "ar": "غرفة عائلية"
     },
-    rates: {
-      fr: [
-        "1 personne : 400 MAD",
-        "2 personnes : 800 MAD",
-        "Adulte supplémentaire : +400 MAD",
-        "Enfant supplémentaire : +200 MAD"
+    "capacity": {
+      "fr": "4 personnes",
+      "en": "4 guests",
+      "ar": "أربعة أشخاص"
+    },
+    "short": {
+      "fr": "Un lit double et un lit simple, avec armoire et espace de rangement pour toute la famille.",
+      "en": "A double bed and a single bed, with a wardrobe and storage space for the whole family.",
+      "ar": "سرير مزدوج وسرير مفرد، مع خزانة ومساحة تخزين للعائلة بأكملها."
+    },
+    "long": {
+      "fr": "Un lit double et un lit simple, avec armoire et espace de rangement pour toute la famille.",
+      "en": "A double bed and a single bed, with a wardrobe and storage space for the whole family.",
+      "ar": "سرير مزدوج وسرير مفرد، مع خزانة ومساحة تخزين للعائلة بأكملها."
+    },
+    "rates": {
+      "fr": [
+        "Lit double et lit simple",
+        "Salle de bain privée",
+        "Wi-Fi",
+        "Climatisation",
+        "Télévision"
       ],
-      en: [
-        "1 guest: 400 MAD",
-        "2 guests: 800 MAD",
-        "Additional adult: +400 MAD",
-        "Additional child: +200 MAD"
+      "en": [
+        "Double and single bed",
+        "Private bathroom",
+        "Wi-Fi",
+        "Air conditioning",
+        "Television"
       ],
-      ar: [
-        "شخص واحد: 400 درهم",
-        "شخصان: 800 درهم",
-        "شخص بالغ إضافي: +400 درهم",
-        "طفل إضافي: +200 درهم"
+      "ar": [
+        "سرير مزدوج وسرير مفرد",
+        "حمام خاص",
+        "واي فاي",
+        "تكييف",
+        "تلفاز"
       ]
     },
-    notes: {
-      fr: ["Capacité maximale : 12 personnes"],
-      en: ["Maximum capacity: 12 guests"],
-      ar: ["السعة القصوى: 12 شخصًا"]
+    "notes": {
+      "fr": [],
+      "en": [],
+      "ar": []
     },
-    images: [
-      "assets/img/dortoir/dortoir-01.jpg"
+    "images": [
+      "https://media.base44.com/images/public/6b0052f68edbb049727b9951/1aea81af0__DSC1908.jpg"
     ],
-    thumbs: [
-      "assets/img/dortoir/dortoir-01-sm.jpg"
+    "thumbs": [
+      "https://media.base44.com/images/public/6b0052f68edbb049727b9951/1aea81af0__DSC1908.jpg"
     ]
   }
 ];
 
 /* ==========================================================================
-   Reservation helper — every "Réserver / Book Now / احجز الآن" goes through here
+   Reservation helper — every "Réserver" button goes through here.
+   Requests are sent to the hotel via WhatsApp (pre-filled message).
    ========================================================================== */
 
 var Reservation = (function () {
   "use strict";
 
+  var MSG = {
+    fr: { hello: "Bonjour, je souhaite réserver à l'Hôtel Imane Al Khalil (Béni Mellal).", checkin: "Arrivée", checkout: "Départ", adults: "Adultes", children: "Enfants", room: "Chambre" },
+    en: { hello: "Hello, I would like to book at Hotel Imane Al Khalil (Béni Mellal).", checkin: "Check-in", checkout: "Check-out", adults: "Adults", children: "Children", room: "Room" },
+    ar: { hello: "مرحبًا، أودّ الحجز في فندق إيمان الخليل (بني ملال).", checkin: "الوصول", checkout: "المغادرة", adults: "البالغون", children: "الأطفال", room: "الغرفة" }
+  };
+
   function isConfigured() {
-    var url = SITE_CONFIG.NOZOUL_RESERVATION_URL;
-    return typeof url === "string" && url.indexOf("PASTE_") !== 0 && url.length > 0;
+    return typeof SITE_CONFIG.WHATSAPP === "string" && SITE_CONFIG.WHATSAPP.length > 0;
+  }
+
+  function whatsappUrl(text) {
+    return "https://wa.me/" + SITE_CONFIG.WHATSAPP + "?text=" + encodeURIComponent(text);
+  }
+
+  function roomName(id, lang) {
+    for (var i = 0; i < ACCOMMODATIONS.length; i++) {
+      if (ACCOMMODATIONS[i].id === id) return ACCOMMODATIONS[i].name[lang] || ACCOMMODATIONS[i].name.fr;
+    }
+    return "";
+  }
+
+  function buildMessage(params) {
+    params = params || {};
+    var lang = MSG[params.lang] ? params.lang : "fr";
+    var m = MSG[lang];
+    var lines = [m.hello];
+    if (params.checkin) lines.push(m.checkin + " : " + params.checkin);
+    if (params.checkout) lines.push(m.checkout + " : " + params.checkout);
+    if (params.adults) lines.push(m.adults + " : " + params.adults);
+    if (params.children) lines.push(m.children + " : " + params.children);
+    if (params.roomType) {
+      var n = roomName(params.roomType, lang);
+      if (n) lines.push(m.room + " : " + n);
+    }
+    return lines.join("\n");
   }
 
   function buildUrl(params) {
-    var base = SITE_CONFIG.NOZOUL_RESERVATION_URL;
-    if (!SITE_CONFIG.NOZOUL_SEND_PARAMS || !params) return base;
-
-    /* Nozoul's booking engine only understands this exact query-string
-       shape: period=CHECKIN,CHECKOUT & adults=N & child=N & ages=A,B,C
-       (checkin/checkout are combined into a single "period" param, and
-       "child"/"ages" are only sent when there is at least one child). */
-    var pairs = [];
-
-    if (params.checkin && params.checkout) {
-      pairs.push("period=" + encodeURIComponent(params.checkin + "," + params.checkout));
-    }
-
-    pairs.push("adults=" + encodeURIComponent(params.adults || "1"));
-
-    var childCount = parseInt(params.children, 10) || 0;
-    if (childCount > 0) {
-      pairs.push("child=" + encodeURIComponent(childCount));
-      var ages = (params.childAges || [])
-        .filter(function (a) { return a !== "" && a !== undefined && a !== null; })
-        .join(",");
-      if (ages) pairs.push("ages=" + encodeURIComponent(ages));
-    }
-
-    if (!pairs.length) return base;
-    return base + (base.indexOf("?") === -1 ? "?" : "&") + pairs.join("&");
+    return whatsappUrl(buildMessage(params));
   }
 
-  /* Opens the Nozoul engine. `params` is optional (dates, guests, roomType). */
   function open(params) {
     if (!isConfigured()) {
-      /* Nothing to open yet — tell the visitor instead of failing silently. */
       if (window.showReservationNotice) window.showReservationNotice();
       return false;
     }
-    var url = buildUrl(params);
-    if (SITE_CONFIG.NOZOUL_OPEN_IN_NEW_TAB) {
-      window.open(url, "_blank", "noopener");
-    } else {
-      window.location.href = url;
-    }
+    window.open(buildUrl(params), "_blank", "noopener");
     return true;
   }
 
-  return { open: open, buildUrl: buildUrl, isConfigured: isConfigured };
+  function openWhatsApp(text) {
+    if (!isConfigured()) return false;
+    window.open(whatsappUrl(text), "_blank", "noopener");
+    return true;
+  }
+
+  return { open: open, openWhatsApp: openWhatsApp, buildUrl: buildUrl, isConfigured: isConfigured };
 })();

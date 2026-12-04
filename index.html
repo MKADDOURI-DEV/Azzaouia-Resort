@@ -3,15 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Azzaouia Resort — depuis 1678, un resort authentique aux portes du Parc National de Tazekka. Chambres, suites et dortoirs à Aïn Sahla, Taza." />
-  <title>Azzaouia Resort — Depuis 1678, Taza</title>
+  <meta name="description" content="Hôtel, café et restaurant à Béni Mellal : chambres, table marocaine et accueil attentionné, au pied du Moyen Atlas." />
+  <title>Hôtel Café &amp; Restaurant Imane Al Khalil — Béni Mellal</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Noto+Kufi+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-  <link rel="icon" type="image/jpeg" href="assets/icons/logo.jpeg" />
-  <link rel="preload" as="image" href="assets/img/hero-poster.jpg" fetchpriority="high" />
+  <link rel="preload" as="image" href="https://media.base44.com/images/public/6b0052f68edbb049727b9951/7007a1272__DSC1927.jpg" fetchpriority="high" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
@@ -19,9 +18,8 @@
   <!-- ============ Loading Screen ============ -->
   <div class="loader" id="loader">
     <div class="loader__inner">
-      <img class="loader__emblem" src="assets/icons/logo.jpeg" alt="Azzaouia Resort" width="56" height="56" />
       <div class="loader__bar"><span></span></div>
-      <p class="loader__text" data-i18n="loader.text">Azzaouia Resort</p>
+      <p class="loader__text" data-i18n="loader.text">Imane Al Khalil</p>
     </div>
   </div>
 
@@ -32,8 +30,7 @@
   <header class="navbar" id="navbar">
     <nav class="nav container">
       <a href="#home" class="nav__logo">
-        <img src="assets/icons/logo.jpeg" alt="Azzaouia Resort" class="nav__logo-mark" width="36" height="36" />
-        <span class="nav__logo-text">Azzaouia Resort</span>
+        <span class="nav__logo-text">Imane Al Khalil</span>
       </a>
 
       <ul class="nav__menu" id="navMenu">
@@ -89,21 +86,22 @@
     <!-- ============ Hero ============ -->
     <section class="hero" id="home">
       <div class="hero__bg">
-        <video class="hero__video" id="heroVideo" muted loop playsinline preload="none"
-               poster="assets/img/hero-poster.jpg" aria-hidden="true" tabindex="-1"
-               data-src="assets/video/azzaouia-hero.mp4"
-               data-src-mobile="assets/video/azzaouia-hero-mobile.mp4"></video>
+        <div class="hero__slides" aria-hidden="true">
+          <div class="hero__slide" style="background-image:url('https://media.base44.com/images/public/6b0052f68edbb049727b9951/7007a1272__DSC1927.jpg')"></div>
+          <div class="hero__slide" style="background-image:url('https://media.base44.com/images/public/6b0052f68edbb049727b9951/6fdc233c8__DSC1881.jpg')"></div>
+          <div class="hero__slide" style="background-image:url('https://media.base44.com/images/public/6b0052f68edbb049727b9951/8a863f3c8__DSC1878.jpg')"></div>
+        </div>
       </div>
       <div class="hero__overlay"></div>
 
       <div class="container hero__content">
-        <p class="hero__eyebrow reveal" data-reveal="fade-up" data-i18n="hero.eyebrow">Bienvenue à Aïn Sahla, Taza</p>
-        <h1 class="hero__title reveal" data-reveal="fade-up" data-delay="80" data-i18n="hero.title">Azzaouia Resort</h1>
-        <p class="hero__slogan reveal" data-reveal="fade-up" data-delay="160" data-i18n="hero.slogan">Depuis 1678 — l'authenticité marocaine aux portes du Parc National de Tazekka</p>
+        <p class="hero__eyebrow reveal" data-reveal="fade-up" data-i18n="hero.eyebrow">Hôtel · Café · Restaurant</p>
+        <h1 class="hero__title reveal" data-reveal="fade-up" data-delay="80" data-i18n="hero.title">L'art de recevoir, au cœur de Béni Mellal</h1>
+        <p class="hero__slogan reveal" data-reveal="fade-up" data-delay="160" data-i18n="hero.slogan">Hôtel, café et restaurant : un lieu pensé pour le repos, la table et la découverte du Maroc.</p>
 
         <div class="hero__cta reveal" data-reveal="fade-up" data-delay="360">
           <button type="button" class="btn btn--gold hero__book" data-reserve data-i18n="cta.book">Réserver</button>
-          <a href="#accommodation" class="btn btn--outline" data-i18n="cta.viewRooms">Découvrir nos hébergements</a>
+          <a href="#accommodation" class="btn btn--outline" data-i18n="cta.viewRooms">Voir les chambres</a>
         </div>
       </div>
 
@@ -117,20 +115,16 @@
     <section class="section section--alt" id="accommodation">
       <div class="container">
         <div class="section__head">
-          <span class="eyebrow reveal" data-reveal="fade-up" data-i18n="acc.eyebrow">Séjournez chez nous</span>
-          <h2 class="section__title reveal" data-reveal="fade-up" data-delay="80" data-i18n="acc.title">Hébergement</h2>
-          <p class="section__sub reveal" data-reveal="fade-up" data-delay="160" data-i18n="acc.sub">
-            Des chambres douillettes aux dortoirs conviviaux — chaque espace marie l'élégance marocaine traditionnelle au confort moderne.
-          </p>
+          <span class="eyebrow reveal" data-reveal="fade-up" data-i18n="acc.eyebrow">Hébergement</span>
+          <h2 class="section__title reveal" data-reveal="fade-up" data-delay="80" data-i18n="acc.title">Nos chambres</h2>
+          <p class="section__sub reveal" data-reveal="fade-up" data-delay="160" data-i18n="acc.sub">Des chambres pensées pour le repos, avec l'essentiel et rien de plus.</p>
         </div>
 
         <!-- Cards are rendered from ACCOMMODATIONS (js/config.js) so all three
              languages share a single source of content. -->
         <div class="stay-grid" id="accommodationGrid"></div>
 
-        <p class="stay-note reveal" data-reveal="fade-up" data-i18n="acc.note">
-          25 chambres et suites au total : 14 chambres doubles, 7 suites et 4 dortoirs.
-        </p>
+        <p class="stay-note reveal" data-reveal="fade-up" data-i18n="acc.note">Les catégories, capacités, équipements et tarifs présentés ci-dessous sont indicatifs et seront confirmés par l'établissement. Les réservations se font par téléphone, WhatsApp ou via le formulaire de contact.</p>
       </div>
     </section>
 
@@ -138,53 +132,39 @@
     <section class="section section--alt" id="services">
       <div class="container">
         <div class="section__head">
-          <span class="eyebrow reveal" data-reveal="fade-up" data-i18n="srv.eyebrow">Services du Resort</span>
-          <h2 class="section__title reveal" data-reveal="fade-up" data-delay="80" data-i18n="srv.title">Nos Services</h2>
-          <p class="section__sub reveal" data-reveal="fade-up" data-delay="160" data-i18n="srv.sub">
-            Chaque détail pensé pour un séjour authentique et sans souci.
-          </p>
+          <span class="eyebrow reveal" data-reveal="fade-up" data-i18n="srv.eyebrow">Services &amp; équipements</span>
+          <h2 class="section__title reveal" data-reveal="fade-up" data-delay="80" data-i18n="srv.title">Ce que nous proposons</h2>
+          <p class="section__sub reveal" data-reveal="fade-up" data-delay="160" data-i18n="srv.sub">Les prestations confirmées de l'établissement, présentées sans surenchère.</p>
         </div>
 
         <div class="services-grid">
           <article class="service reveal" data-reveal="fade-up">
             <div class="service__icon">
-              <svg viewBox="0 0 48 48" width="28" height="28" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M16 6v36M16 6a6 6 0 0 1 0 16M32 6c-4 0-6 8-6 16h6M32 6v36" /></g></svg>
+              <svg viewBox="0 0 48 48" width="28" height="28" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="14" r="5" /><circle cx="34" cy="14" r="5" /><path d="M6 40v-4a8 8 0 0 1 8-8h4a8 8 0 0 1 8 8v4M28 40v-4a8 8 0 0 1 8-8h0a8 8 0 0 1 8 8v4" /></g></svg>
             </div>
             <div class="service__body">
-              <h3 class="service__name" data-i18n="srv.dining">Restauration</h3>
-              <p class="service__desc" data-i18n="srv.diningDesc">Demi-pension ou pension complète, incluse et facturée par jour.</p>
-            </div>
-            <div class="service__foot">
-              <span class="service__badge service__badge--included" data-i18n="srv.diningTag">Inclus</span>
-              <span class="service__billing" data-i18n="srv.perDay">Facturé par jour</span>
+              <h3 class="service__name" data-i18n="srv.g1">Accueil &amp; réception</h3>
+              <p class="service__desc" data-i18n="srv.g1d">Accueil et réception des clients</p>
             </div>
           </article>
 
           <article class="service reveal" data-reveal="fade-up" data-delay="80">
             <div class="service__icon">
-              <svg viewBox="0 0 48 48" width="28" height="28" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="14" r="5" /><circle cx="34" cy="14" r="5" /><path d="M6 40v-4a8 8 0 0 1 8-8h4a8 8 0 0 1 8 8v4M28 40v-4a8 8 0 0 1 8-8h0a8 8 0 0 1 8 8v4" /></g></svg>
+              <svg viewBox="0 0 48 48" width="28" height="28" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 24h6l6-14 4 4-2 10h8l4 4-2 6h-8l-4-4H6z" /><path d="M14 24v8a4 4 0 0 0 4 4h22" /></g></svg>
             </div>
             <div class="service__body">
-              <h3 class="service__name" data-i18n="srv.events">Événementiel</h3>
-              <p class="service__desc" data-i18n="srv.eventsDesc">Organisation de vos mariages, séminaires et célébrations.</p>
-            </div>
-            <div class="service__foot">
-              <span class="service__badge" data-i18n="srv.extra">En supplément</span>
-              <span class="service__billing" data-i18n="srv.perService">Facturé par prestation</span>
+              <h3 class="service__name" data-i18n="srv.g2">Hébergement</h3>
+              <p class="service__desc" data-i18n="srv.g2d">Chambres pour voyageurs et familles</p>
             </div>
           </article>
 
           <article class="service reveal" data-reveal="fade-up" data-delay="160">
             <div class="service__icon">
-              <svg viewBox="0 0 48 48" width="28" height="28" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 24h6l6-14 4 4-2 10h8l4 4-2 6h-8l-4-4H6z" /><path d="M14 24v8a4 4 0 0 0 4 4h22" /></g></svg>
+              <svg viewBox="0 0 48 48" width="28" height="28" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M16 6v36M16 6a6 6 0 0 1 0 16M32 6c-4 0-6 8-6 16h6M32 6v36" /></g></svg>
             </div>
             <div class="service__body">
-              <h3 class="service__name" data-i18n="srv.transport">Transport</h3>
-              <p class="service__desc" data-i18n="srv.transportDesc">Transferts et déplacements depuis Oued Amlil et la région de Taza.</p>
-            </div>
-            <div class="service__foot">
-              <span class="service__badge" data-i18n="srv.extra">En supplément</span>
-              <span class="service__billing" data-i18n="srv.perService">Facturé par prestation</span>
+              <h3 class="service__name" data-i18n="srv.g3">Restauration</h3>
+              <p class="service__desc" data-i18n="srv.g3d">Restaurant sur place</p>
             </div>
           </article>
 
@@ -193,15 +173,12 @@
               <svg viewBox="0 0 48 48" width="28" height="28" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 40c0-8 7-14 16-14s16 6 16 14" /><circle cx="24" cy="16" r="8" /><path d="M24 20v4" /></g></svg>
             </div>
             <div class="service__body">
-              <h3 class="service__name" data-i18n="srv.hiking">Randonnées</h3>
-              <p class="service__desc" data-i18n="srv.hikingDesc">Sorties nature sur les sentiers du Parc National de Tazekka.</p>
-            </div>
-            <div class="service__foot">
-              <span class="service__badge" data-i18n="srv.extra">En supplément</span>
-              <span class="service__billing" data-i18n="srv.perService">Facturé par prestation</span>
+              <h3 class="service__name" data-i18n="srv.g4">Espaces communs</h3>
+              <p class="service__desc" data-i18n="srv.g4d">Espace café</p>
             </div>
           </article>
         </div>
+        <p class="stay-note reveal" data-reveal="fade-up" data-i18n="srv.note">D'autres prestations sont en cours de confirmation. Contactez-nous pour connaître les services disponibles pendant votre séjour.</p>
       </div>
     </section>
 
@@ -209,157 +186,93 @@
     <section class="section" id="gallery">
       <div class="container">
         <div class="section__head">
-          <span class="eyebrow reveal" data-reveal="fade-up" data-i18n="gal.eyebrow">Voyage Visuel</span>
-          <h2 class="section__title reveal" data-reveal="fade-up" data-delay="80" data-i18n="gal.title">Galerie</h2>
-          <p class="section__sub reveal" data-reveal="fade-up" data-delay="160" data-i18n="gal.sub">
-            Un aperçu de la beauté et de l'authenticité d'Azzaouia Resort.
-          </p>
+          <span class="eyebrow reveal" data-reveal="fade-up" data-i18n="gal.eyebrow">Galerie</span>
+          <h2 class="section__title reveal" data-reveal="fade-up" data-delay="80" data-i18n="gal.title">L'hôtel en images</h2>
+          <p class="section__sub reveal" data-reveal="fade-up" data-delay="160" data-i18n="gal.sub">Parcourez les lieux, les chambres, la table et les espaces communs.</p>
         </div>
 
         <div class="gallery__filters reveal" data-reveal="fade-up">
           <button class="gallery__filter is-active" data-filter="all" aria-selected="true" data-i18n="gal.all">Tout</button>
           <button class="gallery__filter" data-filter="rooms" aria-selected="false" data-i18n="gal.rooms">Chambres</button>
-          <button class="gallery__filter" data-filter="suites" aria-selected="false" data-i18n="gal.suites">Suites</button>
-          <button class="gallery__filter" data-filter="dorms" aria-selected="false" data-i18n="gal.dorms">Dortoirs</button>
-          <button class="gallery__filter" data-filter="grounds" aria-selected="false" data-i18n="gal.grounds">Domaine</button>
+          <button class="gallery__filter" data-filter="bathrooms" aria-selected="false" data-i18n="gal.bathrooms">Salles de bain</button>
         </div>
 
         <div class="gallery__grid">
-          <figure class="gallery__item gallery__item--wide" data-category="grounds" data-src="assets/img/galerie/galerie-01.jpg">
-            <img src="assets/img/galerie/galerie-01-sm.jpg" alt="Le Domaine — Azzaouia Resort" loading="lazy" decoding="async" width="900" height="600" />
-            <figcaption data-i18n="gal.capEstate">Le Domaine</figcaption>
+          <figure class="gallery__item gallery__item--tall" data-category="rooms" data-src="https://media.base44.com/images/public/6b0052f68edbb049727b9951/92257b824__DSC1945.jpg">
+            <img src="https://media.base44.com/images/public/6b0052f68edbb049727b9951/92257b824__DSC1945.jpg" alt="Chambre avec lit double" loading="lazy" decoding="async" width="900" height="600" />
+            <figcaption data-i18n="gal.c1">Chambre avec lit double</figcaption>
           </figure>
-          <figure class="gallery__item" data-category="grounds" data-src="assets/img/galerie/galerie-02.jpg">
-            <img src="assets/img/galerie/galerie-02-sm.jpg" alt="Le Domaine — Azzaouia Resort" loading="lazy" decoding="async" width="900" height="600" />
-            <figcaption data-i18n="gal.capEstate">Le Domaine</figcaption>
+          <figure class="gallery__item gallery__item--wide" data-category="rooms" data-src="https://media.base44.com/images/public/6b0052f68edbb049727b9951/3fb7687c4__DSC1995.jpg">
+            <img src="https://media.base44.com/images/public/6b0052f68edbb049727b9951/3fb7687c4__DSC1995.jpg" alt="Chambre à deux lits" loading="lazy" decoding="async" width="900" height="600" />
+            <figcaption data-i18n="gal.c2">Chambre à deux lits</figcaption>
           </figure>
-          <figure class="gallery__item" data-category="grounds" data-src="assets/img/galerie/galerie-03.jpg">
-            <img src="assets/img/galerie/galerie-03-sm.jpg" alt="Le Domaine — Azzaouia Resort" loading="lazy" decoding="async" width="900" height="600" />
-            <figcaption data-i18n="gal.capEstate">Le Domaine</figcaption>
+          <figure class="gallery__item" data-category="rooms" data-src="https://media.base44.com/images/public/6b0052f68edbb049727b9951/a36ecb097__DSC1914.jpg">
+            <img src="https://media.base44.com/images/public/6b0052f68edbb049727b9951/a36ecb097__DSC1914.jpg" alt="Chambre à trois lits" loading="lazy" decoding="async" width="900" height="600" />
+            <figcaption data-i18n="gal.c3">Chambre à trois lits</figcaption>
           </figure>
-          <figure class="gallery__item" data-category="grounds" data-src="assets/img/galerie/galerie-04.jpg">
-            <img src="assets/img/galerie/galerie-04-sm.jpg" alt="Le Domaine — Azzaouia Resort" loading="lazy" decoding="async" width="900" height="600" />
-            <figcaption data-i18n="gal.capEstate">Le Domaine</figcaption>
+          <figure class="gallery__item gallery__item--wide" data-category="rooms" data-src="https://media.base44.com/images/public/6b0052f68edbb049727b9951/1aea81af0__DSC1908.jpg">
+            <img src="https://media.base44.com/images/public/6b0052f68edbb049727b9951/1aea81af0__DSC1908.jpg" alt="Chambre familiale, lit double et lit simple" loading="lazy" decoding="async" width="900" height="600" />
+            <figcaption data-i18n="gal.c4">Chambre familiale, lit double et lit simple</figcaption>
           </figure>
-          <figure class="gallery__item" data-category="grounds" data-src="assets/img/galerie/galerie-05.jpg">
-            <img src="assets/img/galerie/galerie-05-sm.jpg" alt="Le Domaine — Azzaouia Resort" loading="lazy" decoding="async" width="900" height="600" />
-            <figcaption data-i18n="gal.capEstate">Le Domaine</figcaption>
+          <figure class="gallery__item" data-category="rooms" data-src="https://media.base44.com/images/public/6b0052f68edbb049727b9951/7007a1272__DSC1927.jpg">
+            <img src="https://media.base44.com/images/public/6b0052f68edbb049727b9951/7007a1272__DSC1927.jpg" alt="Chambre avec vue" loading="lazy" decoding="async" width="900" height="600" />
+            <figcaption data-i18n="gal.c5">Chambre avec vue</figcaption>
           </figure>
-          <figure class="gallery__item" data-category="grounds" data-src="assets/img/galerie/galerie-06.jpg">
-            <img src="assets/img/galerie/galerie-06-sm.jpg" alt="Le Domaine — Azzaouia Resort" loading="lazy" decoding="async" width="900" height="600" />
-            <figcaption data-i18n="gal.capEstate">Le Domaine</figcaption>
+          <figure class="gallery__item" data-category="rooms" data-src="https://media.base44.com/images/public/6b0052f68edbb049727b9951/178549aac__DSC1992.jpg">
+            <img src="https://media.base44.com/images/public/6b0052f68edbb049727b9951/178549aac__DSC1992.jpg" alt="Chambre à deux lits, côté fenêtre" loading="lazy" decoding="async" width="900" height="600" />
+            <figcaption data-i18n="gal.c6">Chambre à deux lits, côté fenêtre</figcaption>
           </figure>
-          <figure class="gallery__item" data-category="rooms" data-src="assets/img/galerie/galerie-07.jpg">
-            <img src="assets/img/galerie/galerie-07-sm.jpg" alt="Chambre Double — Azzaouia Resort" loading="lazy" decoding="async" width="900" height="600" />
-            <figcaption data-i18n="gal.capRoom">Chambre Double</figcaption>
+          <figure class="gallery__item gallery__item--wide" data-category="rooms" data-src="https://media.base44.com/images/public/6b0052f68edbb049727b9951/572d9968a__DSC1801.jpg">
+            <img src="https://media.base44.com/images/public/6b0052f68edbb049727b9951/572d9968a__DSC1801.jpg" alt="Chambre lumineuse, deux lits" loading="lazy" decoding="async" width="900" height="600" />
+            <figcaption data-i18n="gal.c7">Chambre lumineuse, deux lits</figcaption>
           </figure>
-          <figure class="gallery__item" data-category="grounds" data-src="assets/img/galerie/galerie-08.jpg">
-            <img src="assets/img/galerie/galerie-08-sm.jpg" alt="Le Domaine — Azzaouia Resort" loading="lazy" decoding="async" width="900" height="600" />
-            <figcaption data-i18n="gal.capEstate">Le Domaine</figcaption>
+          <figure class="gallery__item" data-category="rooms" data-src="https://media.base44.com/images/public/6b0052f68edbb049727b9951/cfa27b19f__DSC1860.jpg">
+            <img src="https://media.base44.com/images/public/6b0052f68edbb049727b9951/cfa27b19f__DSC1860.jpg" alt="Chambre simple" loading="lazy" decoding="async" width="900" height="600" />
+            <figcaption data-i18n="gal.c8">Chambre simple</figcaption>
           </figure>
-          <figure class="gallery__item" data-category="rooms" data-src="assets/img/galerie/galerie-09.jpg">
-            <img src="assets/img/galerie/galerie-09-sm.jpg" alt="Chambre Double — Azzaouia Resort" loading="lazy" decoding="async" width="900" height="600" />
-            <figcaption data-i18n="gal.capRoom">Chambre Double</figcaption>
+          <figure class="gallery__item" data-category="rooms" data-src="https://media.base44.com/images/public/6b0052f68edbb049727b9951/28bd0835e__DSC1977.jpg">
+            <img src="https://media.base44.com/images/public/6b0052f68edbb049727b9951/28bd0835e__DSC1977.jpg" alt="Chambre double, vue sur la ville" loading="lazy" decoding="async" width="900" height="600" />
+            <figcaption data-i18n="gal.c9">Chambre double, vue sur la ville</figcaption>
           </figure>
-          <figure class="gallery__item" data-category="rooms" data-src="assets/img/galerie/galerie-10.jpg">
-            <img src="assets/img/galerie/galerie-10-sm.jpg" alt="Chambre Double — Azzaouia Resort" loading="lazy" decoding="async" width="900" height="600" />
-            <figcaption data-i18n="gal.capRoom">Chambre Double</figcaption>
+          <figure class="gallery__item gallery__item--tall" data-category="rooms" data-src="https://media.base44.com/images/public/6b0052f68edbb049727b9951/8a863f3c8__DSC1878.jpg">
+            <img src="https://media.base44.com/images/public/6b0052f68edbb049727b9951/8a863f3c8__DSC1878.jpg" alt="Le balcon" loading="lazy" decoding="async" width="900" height="600" />
+            <figcaption data-i18n="gal.c10">Le balcon</figcaption>
           </figure>
-          <figure class="gallery__item" data-category="rooms" data-src="assets/img/galerie/galerie-11.jpg">
-            <img src="assets/img/galerie/galerie-11-sm.jpg" alt="Chambre Double — Azzaouia Resort" loading="lazy" decoding="async" width="900" height="600" />
-            <figcaption data-i18n="gal.capRoom">Chambre Double</figcaption>
+          <figure class="gallery__item" data-category="rooms" data-src="https://media.base44.com/images/public/6b0052f68edbb049727b9951/6fdc233c8__DSC1881.jpg">
+            <img src="https://media.base44.com/images/public/6b0052f68edbb049727b9951/6fdc233c8__DSC1881.jpg" alt="Le coin coiffeuse" loading="lazy" decoding="async" width="900" height="600" />
+            <figcaption data-i18n="gal.c11">Le coin coiffeuse</figcaption>
           </figure>
-          <figure class="gallery__item" data-category="grounds" data-src="assets/img/galerie/galerie-12.jpg">
-            <img src="assets/img/galerie/galerie-12-sm.jpg" alt="Le Domaine — Azzaouia Resort" loading="lazy" decoding="async" width="900" height="600" />
-            <figcaption data-i18n="gal.capEstate">Le Domaine</figcaption>
+          <figure class="gallery__item" data-category="bathrooms" data-src="https://media.base44.com/images/public/6b0052f68edbb049727b9951/8c8f7ef26__DSC1849.jpg">
+            <img src="https://media.base44.com/images/public/6b0052f68edbb049727b9951/8c8f7ef26__DSC1849.jpg" alt="Salle de bain, meuble en bois" loading="lazy" decoding="async" width="900" height="600" />
+            <figcaption data-i18n="gal.c12">Salle de bain, meuble en bois</figcaption>
           </figure>
-          <figure class="gallery__item" data-category="grounds" data-src="assets/img/galerie/galerie-13.jpg">
-            <img src="assets/img/galerie/galerie-13-sm.jpg" alt="Le Domaine — Azzaouia Resort" loading="lazy" decoding="async" width="900" height="600" />
-            <figcaption data-i18n="gal.capEstate">Le Domaine</figcaption>
+          <figure class="gallery__item gallery__item--tall" data-category="bathrooms" data-src="https://media.base44.com/images/public/6b0052f68edbb049727b9951/0d79a3af8__DSC1848.jpg">
+            <img src="https://media.base44.com/images/public/6b0052f68edbb049727b9951/0d79a3af8__DSC1848.jpg" alt="La douche" loading="lazy" decoding="async" width="900" height="600" />
+            <figcaption data-i18n="gal.c13">La douche</figcaption>
           </figure>
-          <figure class="gallery__item" data-category="grounds" data-src="assets/img/galerie/galerie-14.jpg">
-            <img src="assets/img/galerie/galerie-14-sm.jpg" alt="Le Domaine — Azzaouia Resort" loading="lazy" decoding="async" width="900" height="600" />
-            <figcaption data-i18n="gal.capEstate">Le Domaine</figcaption>
+          <figure class="gallery__item" data-category="bathrooms" data-src="https://media.base44.com/images/public/6b0052f68edbb049727b9951/7cf3247a1__DSC1851.jpg">
+            <img src="https://media.base44.com/images/public/6b0052f68edbb049727b9951/7cf3247a1__DSC1851.jpg" alt="Salle de bain avec vasque" loading="lazy" decoding="async" width="900" height="600" />
+            <figcaption data-i18n="gal.c14">Salle de bain avec vasque</figcaption>
           </figure>
-          <figure class="gallery__item" data-category="grounds" data-src="assets/img/galerie/galerie-15.jpg">
-            <img src="assets/img/galerie/galerie-15-sm.jpg" alt="Le Domaine — Azzaouia Resort" loading="lazy" decoding="async" width="900" height="600" />
-            <figcaption data-i18n="gal.capEstate">Le Domaine</figcaption>
+          <figure class="gallery__item" data-category="bathrooms" data-src="https://media.base44.com/images/public/6b0052f68edbb049727b9951/b1dbfc323__DSC1923.jpg">
+            <img src="https://media.base44.com/images/public/6b0052f68edbb049727b9951/b1dbfc323__DSC1923.jpg" alt="Le miroir rétroéclairé" loading="lazy" decoding="async" width="900" height="600" />
+            <figcaption data-i18n="gal.c15">Le miroir rétroéclairé</figcaption>
           </figure>
-          <figure class="gallery__item" data-category="rooms" data-src="assets/img/galerie/galerie-16.jpg">
-            <img src="assets/img/galerie/galerie-16-sm.jpg" alt="Chambre Double — Azzaouia Resort" loading="lazy" decoding="async" width="900" height="600" />
-            <figcaption data-i18n="gal.capRoom">Chambre Double</figcaption>
+          <figure class="gallery__item" data-category="bathrooms" data-src="https://media.base44.com/images/public/6b0052f68edbb049727b9951/d2a4ab0ba__DSC1955.jpg">
+            <img src="https://media.base44.com/images/public/6b0052f68edbb049727b9951/d2a4ab0ba__DSC1955.jpg" alt="Salle de bain, tons beige" loading="lazy" decoding="async" width="900" height="600" />
+            <figcaption data-i18n="gal.c16">Salle de bain, tons beige</figcaption>
           </figure>
-          <figure class="gallery__item" data-category="rooms" data-src="assets/img/galerie/galerie-17.jpg">
-            <img src="assets/img/galerie/galerie-17-sm.jpg" alt="Chambre Double — Azzaouia Resort" loading="lazy" decoding="async" width="900" height="600" />
-            <figcaption data-i18n="gal.capRoom">Chambre Double</figcaption>
+          <figure class="gallery__item" data-category="bathrooms" data-src="https://media.base44.com/images/public/6b0052f68edbb049727b9951/6a6776039__DSC1956.jpg">
+            <img src="https://media.base44.com/images/public/6b0052f68edbb049727b9951/6a6776039__DSC1956.jpg" alt="Salle de bain avec fenêtre" loading="lazy" decoding="async" width="900" height="600" />
+            <figcaption data-i18n="gal.c17">Salle de bain avec fenêtre</figcaption>
           </figure>
-          <figure class="gallery__item" data-category="grounds" data-src="assets/img/galerie/galerie-18.jpg">
-            <img src="assets/img/galerie/galerie-18-sm.jpg" alt="Le Domaine — Azzaouia Resort" loading="lazy" decoding="async" width="900" height="600" />
-            <figcaption data-i18n="gal.capEstate">Le Domaine</figcaption>
+          <figure class="gallery__item gallery__item--wide" data-category="bathrooms" data-src="https://media.base44.com/images/public/6b0052f68edbb049727b9951/9824db2ff__DSC2031.jpg">
+            <img src="https://media.base44.com/images/public/6b0052f68edbb049727b9951/9824db2ff__DSC2031.jpg" alt="Le lavabo" loading="lazy" decoding="async" width="900" height="600" />
+            <figcaption data-i18n="gal.c18">Le lavabo</figcaption>
           </figure>
-          <figure class="gallery__item" data-category="grounds" data-src="assets/img/galerie/galerie-19.jpg">
-            <img src="assets/img/galerie/galerie-19-sm.jpg" alt="Le Domaine — Azzaouia Resort" loading="lazy" decoding="async" width="900" height="600" />
-            <figcaption data-i18n="gal.capEstate">Le Domaine</figcaption>
-          </figure>
-          <figure class="gallery__item" data-category="rooms" data-src="assets/img/galerie/galerie-20.jpg">
-            <img src="assets/img/galerie/galerie-20-sm.jpg" alt="Chambre Double — Azzaouia Resort" loading="lazy" decoding="async" width="900" height="600" />
-            <figcaption data-i18n="gal.capRoom">Chambre Double</figcaption>
-          </figure>
-          <figure class="gallery__item" data-category="grounds" data-src="assets/img/galerie/galerie-21.jpg">
-            <img src="assets/img/galerie/galerie-21-sm.jpg" alt="Le Domaine — Azzaouia Resort" loading="lazy" decoding="async" width="900" height="600" />
-            <figcaption data-i18n="gal.capEstate">Le Domaine</figcaption>
-          </figure>
-          <figure class="gallery__item" data-category="rooms" data-src="assets/img/galerie/galerie-22.jpg">
-            <img src="assets/img/galerie/galerie-22-sm.jpg" alt="Chambre Double — Azzaouia Resort" loading="lazy" decoding="async" width="900" height="600" />
-            <figcaption data-i18n="gal.capRoom">Chambre Double</figcaption>
-          </figure>
-          <figure class="gallery__item" data-category="rooms" data-src="assets/img/galerie/galerie-23.jpg">
-            <img src="assets/img/galerie/galerie-23-sm.jpg" alt="Chambre Double — Azzaouia Resort" loading="lazy" decoding="async" width="900" height="600" />
-            <figcaption data-i18n="gal.capRoom">Chambre Double</figcaption>
-          </figure>
-          <figure class="gallery__item" data-category="grounds" data-src="assets/img/galerie/galerie-24.jpg">
-            <img src="assets/img/galerie/galerie-24-sm.jpg" alt="Le Domaine — Azzaouia Resort" loading="lazy" decoding="async" width="900" height="600" />
-            <figcaption data-i18n="gal.capEstate">Le Domaine</figcaption>
-          </figure>
-          <figure class="gallery__item" data-category="rooms" data-src="assets/img/galerie/galerie-25.jpg">
-            <img src="assets/img/galerie/galerie-25-sm.jpg" alt="Chambre Double — Azzaouia Resort" loading="lazy" decoding="async" width="900" height="600" />
-            <figcaption data-i18n="gal.capRoom">Chambre Double</figcaption>
-          </figure>
-          <figure class="gallery__item" data-category="rooms" data-src="assets/img/galerie/galerie-26.jpg">
-            <img src="assets/img/galerie/galerie-26-sm.jpg" alt="Chambre Double — Azzaouia Resort" loading="lazy" decoding="async" width="900" height="600" />
-            <figcaption data-i18n="gal.capRoom">Chambre Double</figcaption>
-          </figure>
-          <figure class="gallery__item" data-category="grounds" data-src="assets/img/galerie/galerie-27.jpg">
-            <img src="assets/img/galerie/galerie-27-sm.jpg" alt="Le Domaine — Azzaouia Resort" loading="lazy" decoding="async" width="900" height="600" />
-            <figcaption data-i18n="gal.capEstate">Le Domaine</figcaption>
-          </figure>
-          <figure class="gallery__item" data-category="rooms" data-src="assets/img/chambre-double/chambre-double-01.jpg">
-            <img src="assets/img/chambre-double/chambre-double-01-sm.jpg" alt="Chambre Double — Azzaouia Resort" loading="lazy" decoding="async" width="900" height="600" />
-            <figcaption data-i18n="gal.capRoom">Chambre Double</figcaption>
-          </figure>
-          <figure class="gallery__item" data-category="rooms" data-src="assets/img/chambre-double/chambre-double-02.jpg">
-            <img src="assets/img/chambre-double/chambre-double-02-sm.jpg" alt="Chambre Double — Azzaouia Resort" loading="lazy" decoding="async" width="900" height="600" />
-            <figcaption data-i18n="gal.capRoom">Chambre Double</figcaption>
-          </figure>
-          <figure class="gallery__item" data-category="suites" data-src="assets/img/grande-suite/grande-suite-01.jpg">
-            <img src="assets/img/grande-suite/grande-suite-01-sm.jpg" alt="Grande Suite — Azzaouia Resort" loading="lazy" decoding="async" width="900" height="600" />
-            <figcaption data-i18n="gal.capLargeSuite">Grande Suite</figcaption>
-          </figure>
-          <figure class="gallery__item" data-category="dorms" data-src="assets/img/dortoir/dortoir-01.jpg">
-            <img src="assets/img/dortoir/dortoir-01-sm.jpg" alt="Dortoir — Azzaouia Resort" loading="lazy" decoding="async" width="900" height="600" />
-            <figcaption data-i18n="gal.capDorm">Dortoir</figcaption>
-          </figure>
-          <figure class="gallery__item" data-category="suites" data-src="assets/img/petite-suite/petite-suite-01.jpg">
-            <img src="assets/img/petite-suite/petite-suite-01-sm.jpg" alt="Petite Suite — Azzaouia Resort" loading="lazy" decoding="async" width="900" height="600" />
-            <figcaption data-i18n="gal.capSmallSuite">Petite Suite</figcaption>
-          </figure>
-          <figure class="gallery__item" data-category="suites" data-src="assets/img/petite-suite/petite-suite-02.jpg">
-            <img src="assets/img/petite-suite/petite-suite-02-sm.jpg" alt="Petite Suite — Azzaouia Resort" loading="lazy" decoding="async" width="900" height="600" />
-            <figcaption data-i18n="gal.capSmallSuite">Petite Suite</figcaption>
-          </figure>
-          <figure class="gallery__item" data-category="suites" data-src="assets/img/petite-suite/petite-suite-03.jpg">
-            <img src="assets/img/petite-suite/petite-suite-03-sm.jpg" alt="Petite Suite — Azzaouia Resort" loading="lazy" decoding="async" width="900" height="600" />
-            <figcaption data-i18n="gal.capSmallSuite">Petite Suite</figcaption>
+          <figure class="gallery__item" data-category="bathrooms" data-src="https://media.base44.com/images/public/6b0052f68edbb049727b9951/722a1d145__DSC1822.jpg">
+            <img src="https://media.base44.com/images/public/6b0052f68edbb049727b9951/722a1d145__DSC1822.jpg" alt="Salle de bain carrelée" loading="lazy" decoding="async" width="900" height="600" />
+            <figcaption data-i18n="gal.c19">Salle de bain carrelée</figcaption>
           </figure>
         </div>
       </div>
@@ -371,83 +284,33 @@
         <div class="about__grid">
           <div class="about__media reveal" data-reveal="fade-right">
             <div class="about__img-wrap">
-              <img src="assets/img/galerie/galerie-01-sm.jpg" alt="Azzaouia Resort — le domaine" loading="lazy" width="800" height="1067" />
-            </div>
-            <div class="about__badge glass">
-              <span class="about__badge-num" data-counter="1678">0</span>
-              <span class="about__badge-label" data-i18n="abt.since">Depuis</span>
+              <img src="https://media.base44.com/images/public/6b0052f68edbb049727b9951/cfa27b19f__DSC1860.jpg" alt="Chambre simple" loading="lazy" decoding="async" width="900" height="700" />
             </div>
           </div>
 
           <div class="about__text reveal" data-reveal="fade-left">
-            <span class="eyebrow" data-i18n="abt.eyebrow">Notre Histoire</span>
-            <h2 class="section__title" data-i18n="abt.title">Un Sanctuaire Marocain</h2>
-            <p data-i18n="abt.p1">
-              Niché au village d'Aïn Sahla, aux portes du Parc National de Tazekka, Azzaouia Resort
-              perpétue depuis 1678 une tradition d'hospitalité marocaine authentique. Notre domaine
-              marie l'architecture traditionnelle à un confort chaleureux, pour une expérience vraie
-              et ressourçante.
-            </p>
-            <p data-i18n="abt.p2">
-              Entre chambres, suites et dortoirs, chaque espace raconte une histoire
-              de patience et de soin. Notre équipe veille à ce que chaque hôte se sente non seulement
-              bienvenu, mais véritablement chez lui.
-            </p>
+            <span class="eyebrow" data-i18n="abt.eyebrow">Notre hôtel</span>
+            <h2 class="section__title" data-i18n="abt.title">Un lieu, une manière de recevoir</h2>
+            <p data-i18n="abt.p1">À Béni Mellal, l'Hôtel Café &amp; Restaurant Imane Al Khalil réunit sous un même toit l'hébergement, la table et le café. Un lieu simple et soigné, pour les voyageurs qui traversent la région comme pour ceux qui y vivent.</p>
+            <p data-i18n="abt.p2">Les murs de terre claire, les boiseries et la lumière des après-midi composent un cadre paisible. Nous avons voulu un espace qui laisse la place à l'essentiel : le repos, la conversation et la table.</p>
 
             <ul class="about__features">
-              <li><span class="about__feature-icon">&#10003;</span> <span data-i18n="abt.f1">Architecture marocaine traditionnelle</span></li>
-              <li><span class="about__feature-icon">&#10003;</span> <span data-i18n="abt.f2">Aux portes du Parc National de Tazekka</span></li>
-              <li><span class="about__feature-icon">&#10003;</span> <span data-i18n="abt.f3">Cuisine authentique</span></li>
-              <li><span class="about__feature-icon">&#10003;</span> <span data-i18n="abt.f4">Hospitalité familiale depuis 1678</span></li>
+              <li><span class="about__feature-icon">&#10003;</span> <span data-i18n="abt.f1">Un accueil attentif</span></li>
+              <li><span class="about__feature-icon">&#10003;</span> <span data-i18n="abt.f2">La table sur place</span></li>
+              <li><span class="about__feature-icon">&#10003;</span> <span data-i18n="abt.f3">Au départ de la région</span></li>
             </ul>
 
             <div class="about__stats">
               <div class="stat">
-                <span class="stat__num" data-counter="25">0</span>
-                <span class="stat__label" data-i18n="abt.stat1">Chambres &amp; Suites</span>
+                <span class="stat__num" data-counter="4">0</span>
+                <span class="stat__label" data-i18n="abt.stat1">Catégories de chambres</span>
               </div>
               <div class="stat">
                 <span class="stat__num" data-counter="4">0</span>
-                <span class="stat__label" data-i18n="abt.stat2">Catégories de services</span>
+                <span class="stat__label" data-i18n="abt.stat2">Services confirmés</span>
               </div>
             </div>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ Testimonials ============ -->
-    <section class="section" id="testimonials">
-      <div class="container">
-        <div class="section__head">
-          <span class="eyebrow reveal" data-reveal="fade-up" data-i18n="tst.eyebrow">Avis de nos Hôtes</span>
-          <h2 class="section__title reveal" data-reveal="fade-up" data-delay="80" data-i18n="tst.title">Ce Que Disent Nos Hôtes</h2>
-        </div>
-
-        <div class="testimonials-grid">
-          <article class="testimonial glass reveal" data-reveal="fade-up">
-            <div class="testimonial__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-            <p class="testimonial__quote" data-i18n="tst.q1">Un séjour authentique du début à la fin. Le calme d'Aïn Sahla et la gentillesse de l'équipe nous ont marqués. La Petite Suite était magnifique.</p>
-            <div class="testimonial__author">
-              <div class="testimonial__avatar">SC</div>
-              <div>
-                <strong>Sophie Chen</strong>
-                <span data-i18n="tst.c1">Paris, France</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="testimonial glass reveal" data-reveal="fade-up" data-delay="240">
-            <div class="testimonial__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-            <p class="testimonial__quote" data-i18n="tst.q3">La Grande Suite était spacieuse et confortable pour toute la famille. Les enfants ont adoré les randonnées autour du parc de Tazekka. Nous reviendrons.</p>
-            <div class="testimonial__author">
-              <div class="testimonial__avatar">JR</div>
-              <div>
-                <strong>Jamal Radi</strong>
-                <span data-i18n="tst.c3">Casablanca, Maroc</span>
-              </div>
-            </div>
-          </article>
         </div>
       </div>
     </section>
@@ -458,9 +321,7 @@
         <div class="section__head">
           <span class="eyebrow reveal" data-reveal="fade-up" data-i18n="loc.eyebrow">Nous Trouver</span>
           <h2 class="section__title reveal" data-reveal="fade-up" data-delay="80" data-i18n="loc.title">Notre Localisation</h2>
-          <p class="section__sub reveal" data-reveal="fade-up" data-delay="160" data-i18n="loc.sub">
-            Idéalement situé au village d'Aïn Sahla, aux portes du Parc National de Tazekka.
-          </p>
+          <p class="section__sub reveal" data-reveal="fade-up" data-delay="160" data-i18n="loc.sub">Entre la source, la plaine de Tadla et les premières pentes du Moyen Atlas, la ville est une base idéale pour rayonner.</p>
         </div>
 
         <div class="location__grid">
@@ -471,7 +332,7 @@
               </div>
               <div>
                 <h3 class="location__label" data-i18n="loc.address">Adresse</h3>
-                <p class="location__value" data-i18n="loc.addressVal">Village Aïn Sahla, Commune Bouchfaa, Cercle Oued Amlil, Province de Taza, Maroc</p>
+                <p class="location__value" data-i18n="loc.addressVal">Avenue Mohammed V, 23000 Béni Mellal, Maroc</p>
               </div>
             </div>
             <div class="location__item">
@@ -480,7 +341,7 @@
               </div>
               <div>
                 <h3 class="location__label" data-i18n="loc.region">Région</h3>
-                <p class="location__value" data-i18n="loc.regionVal">Fès-Meknès, Province de Taza</p>
+                <p class="location__value" data-i18n="loc.regionVal">Béni Mellal-Khénifra</p>
               </div>
             </div>
             <div class="location__item">
@@ -488,17 +349,8 @@
                 <svg viewBox="0 0 48 48" width="28" height="28" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="24" cy="24" r="18" /><path d="M24 14v10l7 4" /></g></svg>
               </div>
               <div>
-                <h3 class="location__label" data-i18n="loc.desk">Réception</h3>
-                <p class="location__value" data-i18n="loc.deskVal">Ouverte 24h/24, 7j/7</p>
-              </div>
-            </div>
-            <div class="location__item">
-              <div class="location__icon">
-                <svg viewBox="0 0 48 48" width="28" height="28" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 24h6l6-14 4 4-2 10h8l4 4-2 6h-8l-4-4H6z" /><path d="M14 24v8a4 4 0 0 0 4 4h22" /></g></svg>
-              </div>
-              <div>
-                <h3 class="location__label" data-i18n="loc.access">Accès</h3>
-                <p class="location__value" data-i18n="loc.accessVal">Oued Amlil, Province de Taza — Transport disponible en extra</p>
+                <h3 class="location__label" data-i18n="loc.desk">Horaires</h3>
+                <p class="location__value" data-i18n="loc.deskVal">Horaires communiqués sur demande.</p>
               </div>
             </div>
             <div class="location__item">
@@ -507,15 +359,14 @@
               </div>
               <div>
                 <h3 class="location__label" data-i18n="loc.nearby">À Proximité</h3>
-                <p class="location__value" data-i18n="loc.nearbyVal">Parc National de Tazekka — Randonnées et nature environnante</p>
+                <p class="location__value" data-i18n="loc.nearbyVal">Aïn Asserdoun · Kasbah Ras El Aïn · Les montagnes du Moyen Atlas</p>
               </div>
             </div>
           </div>
-
           <div class="location__map reveal" data-reveal="fade-left">
             <iframe
-              src="https://www.openstreetmap.org/export/embed.html?bbox=-4.36%2C34.08%2C-4.16%2C34.28&layer=mapnik&marker=34.18%2C-4.26"
-              title="Carte montrant la localisation d'Azzaouia Resort à Aïn Sahla, Taza"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=-6.40%2C32.30%2C-6.30%2C32.37&layer=mapnik&marker=32.3373%2C-6.3498"
+              title="Carte : Hôtel Imane Al Khalil, Béni Mellal"
               data-i18n-attr="title:loc.mapTitle"
               loading="lazy"
             ></iframe>
@@ -593,11 +444,9 @@
     <section class="section" id="contact">
       <div class="container">
         <div class="section__head">
-          <span class="eyebrow reveal" data-reveal="fade-up" data-i18n="ctc.eyebrow">Contactez-nous</span>
-          <h2 class="section__title reveal" data-reveal="fade-up" data-delay="80" data-i18n="ctc.title">Contact</h2>
-          <p class="section__sub reveal" data-reveal="fade-up" data-delay="160" data-i18n="ctc.sub">
-            Une question ou une demande particulière ? Notre équipe est à votre écoute.
-          </p>
+          <span class="eyebrow reveal" data-reveal="fade-up" data-i18n="ctc.eyebrow">Contact &amp; réservation</span>
+          <h2 class="section__title reveal" data-reveal="fade-up" data-delay="80" data-i18n="ctc.title">Écrivez-nous</h2>
+          <p class="section__sub reveal" data-reveal="fade-up" data-delay="160" data-i18n="ctc.sub">Une question, une disponibilité, une demande particulière : nous vous répondons directement.</p>
         </div>
 
         <div class="contact__grid">
@@ -606,51 +455,49 @@
               <span class="contact__icon">&#9742;</span>
               <div>
                 <strong data-i18n="ctc.phone">Téléphone</strong>
-                <p><a href="tel:+212661893587" dir="ltr">06.63.33.56.72</a></p>
-                <p><a href="tel:+212661893587" dir="ltr">06.70.19.60.94</a></p>
+                <p><a href="tel:+212523000000" dir="ltr">+212 5 23 00 00 00</a></p>
               </div>
             </div>
             <div class="contact__item glass reveal" data-reveal="fade-right" data-delay="80">
-              <span class="contact__icon">&#9993;</span>
+              <span class="contact__icon">&#128172;</span>
               <div>
-                <strong data-i18n="ctc.email">Email</strong>
-                <p><a href="mailto:azzaouiaresort@gmail.com" dir="ltr">azzaouiaresort@gmail.com</a></p>
+                <strong data-i18n="ctc.whatsapp">WhatsApp</strong>
+                <p><a href="https://wa.me/212523000000" target="_blank" rel="noopener" dir="ltr">+212 5 23 00 00 00</a></p>
               </div>
             </div>
             <div class="contact__item glass reveal" data-reveal="fade-right" data-delay="160">
-              <span class="contact__icon">&#9873;</span>
+              <span class="contact__icon">&#9993;</span>
               <div>
-                <strong data-i18n="ctc.address">Adresse</strong>
-                <p data-i18n="loc.addressVal">Village Aïn Sahla, Commune Bouchfaa, Cercle Oued Amlil, Province de Taza, Maroc</p>
+                <strong data-i18n="ctc.email">E-mail</strong>
+                <p><a href="mailto:contact@imanealkhalil.ma" dir="ltr">contact@imanealkhalil.ma</a></p>
               </div>
             </div>
             <div class="contact__item glass reveal" data-reveal="fade-right" data-delay="240">
-              <span class="contact__icon">&#9201;</span>
+              <span class="contact__icon">&#9873;</span>
               <div>
-                <strong data-i18n="ctc.desk">Réception</strong>
-                <p data-i18n="loc.deskVal">Ouverte 24h/24, 7j/7</p>
+                <strong data-i18n="ctc.address">Adresse</strong>
+                <p data-i18n="loc.addressVal">Avenue Mohammed V, 23000 Béni Mellal, Maroc</p>
               </div>
             </div>
             <div class="contact__item glass reveal" data-reveal="fade-right" data-delay="320">
-              <span class="contact__icon">&#128179;</span>
+              <span class="contact__icon">&#9201;</span>
               <div>
-                <strong data-i18n="ctc.payment">Modes de paiement</strong>
-                <p data-i18n="ctc.paymentVal">Espèces, virement bancaire, chèque</p>
+                <strong data-i18n="ctc.desk">Horaires</strong>
+                <p data-i18n="loc.deskVal">Horaires communiqués sur demande.</p>
               </div>
             </div>
           </div>
-
           <form class="contact__form glass reveal" data-reveal="fade-left" id="contactForm" novalidate>
-            <h3 class="booking-form__title" data-i18n="ctc.formTitle">Envoyez-nous un message</h3>
-            <p class="booking-form__sub" data-i18n="ctc.formSub">Questions ou demandes particulières ? Nous répondons sous 24h.</p>
+            <h3 class="booking-form__title" data-i18n="ctc.formTitle">Demande de réservation</h3>
+            <p class="booking-form__sub" data-i18n="ctc.formSub">Renseignez vos dates et vos coordonnées. Votre demande part par WhatsApp ou par e-mail.</p>
 
             <div class="form__row">
               <div class="form__group">
-                <label for="name" data-i18n="ctc.name">Nom complet</label>
+                <label for="name" data-i18n="ctc.name">Nom et prénom</label>
                 <input type="text" id="name" name="name" required autocomplete="name" />
               </div>
               <div class="form__group">
-                <label for="email" data-i18n="ctc.email">Email</label>
+                <label for="email" data-i18n="ctc.email">E-mail</label>
                 <input type="email" id="email" name="email" required autocomplete="email" dir="ltr" />
               </div>
             </div>
@@ -660,7 +507,7 @@
               <textarea id="message" name="message" rows="4"></textarea>
             </div>
 
-            <button type="submit" class="btn btn--gold btn--block" data-i18n="ctc.send">Envoyer le message</button>
+            <button type="submit" class="btn btn--gold btn--block" data-i18n="ctc.send">Envoyer par WhatsApp</button>
             <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
           </form>
         </div>
@@ -675,25 +522,13 @@
       <div class="footer__grid">
         <div class="footer__col">
           <div class="footer__logo">
-            <img src="assets/icons/logo.jpeg" alt="Azzaouia Resort" width="32" height="32" style="border-radius:50%;object-fit:cover;" />
-            <span>Azzaouia Resort</span>
+            <span>Imane Al Khalil</span>
           </div>
-          <p class="footer__tagline" data-i18n="ftr.tagline">Depuis 1678 — l'authenticité marocaine aux portes du Parc National de Tazekka</p>
-          <div class="footer__social">
-            <a href="#" class="footer__social-link" aria-label="Facebook">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.69.24 2.69.24v2.97h-1.52c-1.49 0-1.96.93-1.96 1.89v2.25h3.33l-.53 3.49h-2.8V24C19.61 23.1 24 18.1 24 12.07z" /></svg>
-            </a>
-            <a href="#" class="footer__social-link" aria-label="Instagram">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.5" cy="6.5" r="1" fill="currentColor" /></svg>
-            </a>
-            <a href="#" class="footer__social-link" aria-label="Twitter">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M22 5.8c-.7.3-1.5.5-2.3.6.8-.5 1.5-1.3 1.8-2.3-.8.5-1.7.8-2.6 1a4.1 4.1 0 0 0-7 3.7A11.7 11.7 0 0 1 3.4 4.4a4.1 4.1 0 0 0 1.3 5.5c-.7 0-1.3-.2-1.9-.5v.1c0 2 1.4 3.6 3.3 4a4.1 4.1 0 0 1-1.9.1c.5 1.6 2 2.8 3.8 2.8A8.3 8.3 0 0 1 2 18.2a11.7 11.7 0 0 0 6.3 1.8c7.5 0 11.7-6.2 11.7-11.7v-.5c.8-.6 1.5-1.3 2-2z" /></svg>
-            </a>
-          </div>
+          <p class="footer__tagline" data-i18n="ftr.tagline">Hôtel, café et restaurant au cœur de Béni Mellal.</p>
         </div>
 
         <div class="footer__col">
-          <h3 class="footer__heading" data-i18n="ftr.quick">Liens Rapides</h3>
+          <h3 class="footer__heading" data-i18n="ftr.quick">Navigation</h3>
           <ul class="footer__links">
             <li><a href="#home" data-i18n="nav.home">Accueil</a></li>
             <li><a href="#accommodation" data-i18n="nav.accommodation">Hébergement</a></li>
@@ -704,26 +539,25 @@
         <div class="footer__col">
           <h3 class="footer__heading" data-i18n="ftr.services">Services</h3>
           <ul class="footer__links">
-            <li><a href="#services" data-i18n="srv.dining">Restauration</a></li>
-            <li><a href="#services" data-i18n="srv.events">Événementiel</a></li>
-            <li><a href="#services" data-i18n="srv.transport">Transport</a></li>
-            <li><a href="#services" data-i18n="srv.hiking">Randonnées</a></li>
+            <li><a href="#services" data-i18n="srv.g1">Accueil &amp; réception</a></li>
+            <li><a href="#services" data-i18n="srv.g2">Hébergement</a></li>
+            <li><a href="#services" data-i18n="srv.g3">Restauration</a></li>
+            <li><a href="#services" data-i18n="srv.g4">Espaces communs</a></li>
           </ul>
         </div>
 
         <div class="footer__col">
           <h3 class="footer__heading" data-i18n="ftr.contact">Contact</h3>
           <ul class="footer__contact">
-            <li data-i18n="loc.addressVal">Village Aïn Sahla, Commune Bouchfaa, Cercle Oued Amlil, Province de Taza</li>
-            <li><a href="tel:+212661893587" dir="ltr">+212 6 61 89 35 87</a></li>
-            <li><a href="mailto:contact@azzaouiaresort.ma" dir="ltr">contact@azzaouiaresort.ma</a></li>
+            <li data-i18n="loc.addressVal">Avenue Mohammed V, 23000 Béni Mellal, Maroc</li>
+            <li><a href="tel:+212523000000" dir="ltr">+212 5 23 00 00 00</a></li>
+            <li><a href="mailto:contact@imanealkhalil.ma" dir="ltr">contact@imanealkhalil.ma</a></li>
           </ul>
         </div>
       </div>
 
       <div class="footer__bottom">
-        <p>&copy; <span id="year"></span> <span data-i18n="ftr.rights">Azzaouia Resort. Tous droits réservés.</span></p>
-        <p data-i18n="ftr.since">Une histoire d'hospitalité depuis 1678</p>
+        <p>&copy; <span id="year"></span> <span data-i18n="ftr.rights">Imane Al Khalil. Tous droits réservés.</span></p>
       </div>
     </div>
   </footer>
@@ -759,9 +593,9 @@
     </figure>
   </div>
 
-  <!-- ============ Reservation notice (only if the Nozoul URL is still missing) ============ -->
+  <!-- ============ Reservation notice (only if the WhatsApp number is missing) ============ -->
   <div class="toast" id="reservationToast" role="status" aria-live="polite" hidden>
-    <span data-i18n="booking.notConfigured">Le moteur de réservation n'est pas encore configuré.</span>
+    <span data-i18n="booking.notConfigured">Merci de nous contacter par téléphone.</span>
   </div>
 
   <script src="js/config.js"></script>
