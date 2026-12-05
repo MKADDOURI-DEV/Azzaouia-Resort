@@ -6,24 +6,24 @@
 /* ---------- Design Tokens ---------- */
 :root {
   /* Color ramps */
-  --green-900: #06281d;
-  --green-800: #0b3d2e;
-  --green-700: #0f4d3a;
-  --green-600: #15604a;
-  --green-500: #1c7a5c;
+  --green-900: #111d15;
+  --green-800: #1B3022;
+  --green-700: #28402F;
+  --green-600: #345240;
+  --green-500: #416650;
 
-  --beige-100: #f7f3ec;
-  --beige-200: #efe7d8;
-  --beige-300: #e4d6bd;
-  --beige-400: #d4c09a;
+  --beige-100: #FDFBF7;
+  --beige-200: #F2EBE3;
+  --beige-300: #E6DACB;
+  --beige-400: #D3C3AC;
 
-  --gold-300: #e8c878;
-  --gold-400: #d4af37;
-  --gold-500: #c9a227;
-  --gold-600: #b08d1e;
+  --gold-300: #D8C79B;
+  --gold-400: #C7B07A;
+  --gold-500: #B89D5E;
+  --gold-600: #9C8348;
 
   --white: #ffffff;
-  --ink-900: #1a1a1a;
+  --ink-900: #2A2A26;
   --ink-700: #3a3a3a;
   --ink-500: #6b6b6b;
   --ink-300: #b0b0b0;
@@ -35,12 +35,12 @@
   --text: var(--ink-900);
   --text-muted: var(--ink-500);
   --heading: var(--green-800);
-  --border: rgba(11, 61, 46, 0.12);
+  --border: rgba(27, 48, 34, 0.12);
   --glass-bg: rgba(255, 255, 255, 0.65);
   --glass-border: rgba(255, 255, 255, 0.5);
-  --shadow-sm: 0 2px 12px rgba(11, 61, 46, 0.06);
-  --shadow-md: 0 8px 30px rgba(11, 61, 46, 0.10);
-  --shadow-lg: 0 20px 60px rgba(11, 61, 46, 0.15);
+  --shadow-sm: 0 2px 12px rgba(27, 48, 34, 0.06);
+  --shadow-md: 0 8px 30px rgba(27, 48, 34, 0.10);
+  --shadow-lg: 0 20px 60px rgba(27, 48, 34, 0.15);
 
   /* Typography */
   --font-display: "Cormorant Garamond", Georgia, serif;
@@ -79,15 +79,15 @@
 
 /* Dark mode overrides */
 [data-theme="dark"] {
-  --bg: #0a1f17;
-  --bg-alt: #0d261c;
-  --surface: #103024;
-  --text: #f0ebe0;
-  --text-muted: #9fb3a8;
-  --heading: #e8c878;
-  --border: rgba(232, 200, 120, 0.15);
+  --bg: #121c15;
+  --bg-alt: #17231a;
+  --surface: #1d2b21;
+  --text: #F2EBE3;
+  --text-muted: #a9b3a8;
+  --heading: #D8C79B;
+  --border: rgba(216, 199, 155, 0.15);
   --glass-bg: rgba(16, 48, 36, 0.55);
-  --glass-border: rgba(232, 200, 120, 0.18);
+  --glass-border: rgba(216, 199, 155, 0.18);
   --shadow-sm: 0 2px 12px rgba(0, 0, 0, 0.3);
   --shadow-md: 0 8px 30px rgba(0, 0, 0, 0.4);
   --shadow-lg: 0 20px 60px rgba(0, 0, 0, 0.5);
@@ -218,14 +218,14 @@ ul {
 }
 
 .btn--gold {
-  background: linear-gradient(135deg, var(--gold-400), var(--gold-500));
-  color: var(--green-900);
-  box-shadow: 0 4px 18px rgba(212, 175, 55, 0.35);
+  background: linear-gradient(135deg, #C05F43, #A44C33);
+  color: #fff;
+  box-shadow: 0 4px 18px rgba(192, 95, 67, 0.35);
 }
 
 .btn--gold:hover {
   transform: translateY(-2px);
-  box-shadow: 0 8px 28px rgba(212, 175, 55, 0.5);
+  box-shadow: 0 8px 28px rgba(192, 95, 67, 0.5);
 }
 
 .btn--gold::after {
@@ -308,7 +308,7 @@ ul {
 .loader__bar {
   width: 200px;
   height: 2px;
-  background: rgba(232, 200, 120, 0.2);
+  background: rgba(216, 199, 155, 0.2);
   border-radius: var(--r-full);
   overflow: hidden;
   margin: 0 auto var(--space-3);
@@ -476,7 +476,7 @@ ul {
 }
 
 .theme-toggle:hover {
-  background: rgba(212, 175, 55, 0.15);
+  background: rgba(184, 157, 94, 0.15);
   color: var(--gold-400);
 }
 
@@ -591,9 +591,9 @@ ul {
   inset: 0;
   background: linear-gradient(
     180deg,
-    rgba(6, 40, 29, 0.12) 0%,
-    rgba(6, 40, 29, 0.05) 45%,
-    rgba(6, 40, 29, 0.5) 100%
+    rgba(17, 29, 21, 0.12) 0%,
+    rgba(17, 29, 21, 0.05) 45%,
+    rgba(17, 29, 21, 0.5) 100%
   );
 }
 
@@ -721,7 +721,7 @@ ul {
 }
 
 [data-theme="dark"] .hero-booking__ages {
-  background: rgba(232, 200, 120, 0.06);
+  background: rgba(216, 199, 155, 0.06);
 }
 
 .hero-booking__ages-label {
@@ -765,7 +765,7 @@ ul {
 
 .hero-booking__age-item select:focus {
   border-color: var(--gold-400);
-  box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.15);
+  box-shadow: 0 0 0 3px rgba(184, 157, 94, 0.15);
   outline: none;
 }
 
@@ -798,10 +798,10 @@ ul {
 .hero-booking__summary {
   margin-top: var(--space-3);
   padding: var(--space-4) var(--space-5);
-  background: rgba(6, 40, 29, 0.88);
+  background: rgba(17, 29, 21, 0.88);
   border-radius: var(--r-lg);
-  border: 1px solid rgba(232, 200, 120, 0.2);
-  color: #f0ebe0;
+  border: 1px solid rgba(216, 199, 155, 0.2);
+  color: #F2EBE3;
 }
 
 .hero-booking__summary-title {
@@ -824,7 +824,7 @@ ul {
   justify-content: space-between;
   align-items: center;
   padding: 0.4rem 0;
-  border-bottom: 1px solid rgba(232, 200, 120, 0.12);
+  border-bottom: 1px solid rgba(216, 199, 155, 0.12);
   gap: 1rem;
 }
 
@@ -1088,7 +1088,7 @@ ul {
   font-family: var(--font-display);
   font-size: 1.1rem;
   color: #fff;
-  background: linear-gradient(transparent, rgba(6, 40, 29, 0.8));
+  background: linear-gradient(transparent, rgba(17, 29, 21, 0.8));
   opacity: 0;
   transform: translateY(10px);
   transition: opacity var(--t-fast) var(--ease), transform var(--t-fast) var(--ease);
@@ -1207,7 +1207,7 @@ ul {
 }
 
 [data-theme="dark"] .accordion__header:hover {
-  background: rgba(232, 200, 120, 0.06);
+  background: rgba(216, 199, 155, 0.06);
 }
 
 .accordion__icon {
@@ -1338,7 +1338,7 @@ ul {
 .form__group select:focus,
 .form__group textarea:focus {
   border-color: var(--gold-400);
-  box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.15);
+  box-shadow: 0 0 0 3px rgba(184, 157, 94, 0.15);
   outline: none;
 }
 
@@ -1509,7 +1509,7 @@ ul {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: rgba(6, 24, 18, 0.92);
+  background: rgba(10, 17, 12, 0.92);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
   padding: var(--space-6);
@@ -1629,7 +1629,7 @@ ul {
 }
 
 [data-theme="dark"] .booking-form__ages {
-  background: rgba(232, 200, 120, 0.06);
+  background: rgba(216, 199, 155, 0.06);
 }
 
 @keyframes fadeInDown {
@@ -1678,7 +1678,7 @@ ul {
 
 .booking-form__age-item select:focus {
   border-color: var(--gold-400);
-  box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.15);
+  box-shadow: 0 0 0 3px rgba(184, 157, 94, 0.15);
   outline: none;
 }
 
@@ -2086,7 +2086,7 @@ body.is-locked {
 .stay-modal__backdrop {
   position: absolute;
   inset: 0;
-  background: rgba(6, 24, 18, 0.72);
+  background: rgba(10, 17, 12, 0.72);
   backdrop-filter: blur(6px);
   -webkit-backdrop-filter: blur(6px);
   opacity: 0;
@@ -2131,7 +2131,7 @@ body.is-locked {
   justify-content: center;
   border-radius: var(--r-full);
   color: #fff;
-  background: rgba(6, 40, 29, 0.55);
+  background: rgba(17, 29, 21, 0.55);
   transition: background var(--t-fast) var(--ease), color var(--t-fast) var(--ease);
 }
 
@@ -2207,7 +2207,7 @@ body.is-locked {
 
 [data-theme="dark"] .stay-detail__tag {
   color: var(--gold-300);
-  background: rgba(232, 200, 120, 0.12);
+  background: rgba(216, 199, 155, 0.12);
 }
 
 .stay-detail__title {
@@ -2314,7 +2314,7 @@ body.is-locked {
 }
 
 .lang__toggle:hover {
-  background: rgba(212, 175, 55, 0.15);
+  background: rgba(184, 157, 94, 0.15);
   color: var(--gold-400);
 }
 
@@ -2564,7 +2564,7 @@ body.is-locked {
 
 [data-theme="dark"] .service__badge--included {
   color: var(--gold-300);
-  background: rgba(232, 200, 120, 0.12);
+  background: rgba(216, 199, 155, 0.12);
 }
 
 .service__billing {
@@ -2606,7 +2606,7 @@ body.is-locked {
 }
 
 @media (max-width: 420px) {
-  .nav__logo-text { display: none; }
+  .nav__logo-text { font-size: 1.1rem; letter-spacing: 0.01em; }
 }
 
 /* Navbar breathing room between 861px and 1100px: the language switcher
@@ -2628,7 +2628,7 @@ body.is-locked {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: rgba(6, 40, 29, 0.6);
+  background: rgba(17, 29, 21, 0.6);
   color: #fff;
   font-family: var(--font-display);
   font-size: 2.4rem;
@@ -2643,7 +2643,7 @@ body.is-locked {
 
 /* Booking card déplacée hors du hero : fond propre, lisible */
 .section--booking {
-  background: linear-gradient(180deg, #06281d 0%, #0b3b2b 100%);
+  background: linear-gradient(180deg, #111d15 0%, #1B3022 100%);
 }
 .section--booking .hero-booking { margin-top: 0; }
 .section--booking .hero-booking__card {
@@ -2675,4 +2675,19 @@ body.is-locked {
 @media (prefers-reduced-motion: reduce) {
   .hero__slide { animation: none; }
   .hero__slide:first-child { opacity: 1; }
+}
+
+
+/* ---- Mobile : pas de scroll horizontal, contacts qui ne débordent pas ---- */
+html, body { overflow-x: clip; }
+main, footer { overflow-x: clip; }
+.contact__grid > *, .contact__item > div, .location__item > div { min-width: 0; }
+.contact__item p, .contact__item a, .location__value { overflow-wrap: anywhere; }
+@media (max-width: 480px) {
+  .nav__logo-text { max-width: 9.5rem; overflow: hidden; text-overflow: ellipsis; }
+  .contact__item { padding: var(--space-3); gap: var(--space-2); }
+  .section__title { overflow-wrap: break-word; }
+}
+@media (max-width: 600px) {
+  .hero__scroll { display: none; }
 }
